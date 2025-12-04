@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.mapper.ActivityMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.example.entity.Activity">
+        <id column="id" property="id" />
+        <result column="activity_name" property="activityName" />
+        <result column="activity_type" property="activityType" />
+        <result column="description" property="description" />
+        <result column="activity_max_count" property="activityMaxCount" />
+        <result column="longitude" property="longitude" />
+        <result column="latitude" property="latitude" />
+        <result column="location" property="location" />
+        <result column="create_by" property="createBy" />
+        <result column="create_time" property="createTime" />
+        <result column="apply_start_time" property="applyStartTime" />
+        <result column="apply_end_time" property="applyEndTime" />
+        <result column="audit_status" property="auditStatus" />
+        <result column="hold_time" property="holdTime" />
+        <result column="check_in_distance" property="checkInDistance" />
+        <result column="check_in_start_time" property="checkInStartTime" />
+        <result column="check_in_end_time" property="checkInEndTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, activity_name, activity_type, description, activity_max_count, longitude, latitude, location, create_by, create_time, apply_start_time, apply_end_time, audit_status, hold_time, check_in_distance, check_in_start_time, check_in_end_time
+    </sql>
+
+</mapper>

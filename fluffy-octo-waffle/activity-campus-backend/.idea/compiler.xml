@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="boot_restaurant" />
+        <module name="rubbish" />
+        <module name="login" />
+        <module name="activity-campus-backend" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="boot-restaurant" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="activity-campus-backend" options="-parameters" />
+      <module name="boot-restaurant" options="-parameters" />
+      <module name="boot_restaurant" options="-parameters" />
+      <module name="login" options="-parameters" />
+      <module name="rubbish" options="-parameters" />
+    </option>
+  </component>
+</project>

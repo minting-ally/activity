@@ -1,0 +1,26 @@
+server:
+  #设置后端服务器的端口号
+  port: 9090
+  servlet:
+    #配置服务器的访问工程名
+    context-path: /api
+
+spring:
+  datasource:
+    #加载mysql驱动
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/activity?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf8&useSSL=false
+    username: root
+    password: 123456
+
+
+
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  #配置mapper.xml文件的映射地址  classpath代指的就是resources目录
+  mapper-locations: classpath:mappers/*.xml
+  #给包取别名
+  type-aliases-package: com.example.bean
+
