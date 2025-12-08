@@ -24,6 +24,8 @@
         <van-cell title="团队队长" :value="teamInfo.createName || '--'" />
         <van-cell title="创建时间" :value="formatTime(teamInfo.createTime)" />
         <van-cell title="团队状态" :value="teamStatusText" />
+         <van-cell title="报名开始时间" :value="formatTime(teamInfo.applyStartTime)" />
+          <van-cell title="报名结束时间" :value="formatTime(teamInfo.applyEndTime)" />
         <van-cell title="位置" :value="teamInfo.location || '未填写'" />
         <div class="map-wrapper">
           <div class="map-container" :class="{ 'map-container--disabled': !hasLocation }">
